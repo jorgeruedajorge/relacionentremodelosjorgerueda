@@ -13,5 +13,4 @@ public class Entrenador {
     private String nombre;
     private int experiencia;
 
-    // ACTIVIDAD: la relación con Equipo se escribe en la clase Equipo
 }

@@ -3,6 +3,9 @@ package com.jr.arenagg.model;
 import jakarta.persistence.*;
 import lombok.Data;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Data
 @Entity
 public class Equipo {
@@ -17,6 +20,6 @@ public class Equipo {
     @JoinColumn(name = "entrenador_id", unique = true)
     private Entrenador entrenador;
 
-    // PASO 2: ver la lista de jugadores desde el equipo (las dos partes)
-    // ACTIVIDAD: cada equipo tiene un entrenador (uno a uno)
+    @ManyToMany(mappedBy = "equipos")
+    private List<Patrocinador> patrocinadores = new ArrayList<>();
 }

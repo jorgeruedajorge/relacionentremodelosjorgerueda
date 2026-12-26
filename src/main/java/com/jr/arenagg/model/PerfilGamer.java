@@ -14,5 +14,4 @@ public class PerfilGamer {
     private String rango;
     private String plataforma;
 
-    // PASO 3: la relación con Jugador se escribe en la clase Jugador
 }

@@ -13,6 +13,4 @@ public class Torneo {
     private String nombre;
     private double premio;
 
-    // PASO 4: equipos inscritos en el torneo (muchos a muchos)
-    // PASO 5: videojuego del torneo (muchos a uno)
 }
